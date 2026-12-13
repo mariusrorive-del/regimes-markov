@@ -12,6 +12,12 @@ Le notebook `approche.ipynb` contient :
 - une comparaison chiffrée entre un régime calme et un régime de tensions tarifaires ;
 - une vérification par Monte-Carlo et la simulation d'un scénario d'annonces.
 
+Les figures produites par le notebook sont enregistrées dans `figures/`.
+
+![Distribution stationnaire et temps de retour en fonction de l'intensité de l'annonce](figures/approche_B.png)
+
+![Scénario d'annonces sur 120 séances](figures/scenario.png)
+
 Les matrices et les coefficients sont fixés à la main à titre d'illustration ; ils ne sont pas estimés sur des données.
 
 ## Dépendances
